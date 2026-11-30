@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00C9FF&height=180&section=header&text=Murilo%20Prado&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20engineer%20%C2%B7%20Java%20%C2%B7%20AWS%20%C2%B7%20horses&descAlignY=56&descSize=18" alt="banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0d0a,50:12150f,100:262b20&height=180&section=header&text=Murilo%20Prado&fontSize=48&fontColor=f5b43c&animation=fadeIn&fontAlignY=36&desc=Backend%20engineer%20%C2%B7%20Java%20%C2%B7%20AWS%20%C2%B7%20horses&descAlignY=56&descSize=18&descColor=ffd98a" alt="banner" />
 </p>
 
 <p align="center">
   <a href="https://github.com/murilokprado">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C9FF&center=true&vCenter=true&width=520&lines=Senior+Software+Engineer+%40+Banco+BV;Building+QuartoDMilha+%F0%9F%90%8E;Java+%2B+Spring+Boot+since+forever+%E2%98%95;Event-driven+all+the+things+%E2%9A%A1;Shipping+with+Cursor+%26+Claude+Code+%F0%9F%A4%96" alt="typing" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F5B43C&center=true&vCenter=true&width=520&lines=Senior+Software+Engineer+%40+Banco+BV;Building+QuartoDMilha+%F0%9F%90%8E;Java+%2B+Spring+Boot+since+forever+%E2%98%95;Event-driven+all+the+things+%E2%9A%A1;Shipping+with+Cursor+%26+Claude+Code+%F0%9F%A4%96" alt="typing" />
   </a>
 </p>
 
@@ -66,5 +66,5 @@ I'm Murilo, a backend engineer from **Joinville, SC 🇧🇷**, working remote. 
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:7F00FF&height=100&section=footer" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:262b20,50:12150f,100:0b0d0a&height=100&section=footer" alt="footer" />
 </p>
