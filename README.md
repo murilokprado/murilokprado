@@ -108,7 +108,7 @@ A live SaaS platform for Quarter Horse barrel-racing ("Três Tambores") events: 
 ## 📂 Public repos worth a look
 
 - [open-banking-endpoints](https://github.com/murilokprado/open-banking-endpoints): Open Banking docs and endpoints of Brazilian institutions
-- [kafka-ecommerce](https://github.com/murilokprado/kafka-ecommerce): event-driven e-commerce with Apache Kafka
+- [kafka-ecommerce](https://github.com/murilokprado/kafka-ecommerce): Apache Kafka sample with Docker
 - [terraform](https://github.com/murilokprado/terraform): Terraform studies
 
 ---
